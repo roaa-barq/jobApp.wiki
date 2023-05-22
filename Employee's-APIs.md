@@ -35,3 +35,20 @@ for deleting, we used this API “router.delete('/jobs/:id',UserController.delet
 message: “Job deleted successfully”
 
 }
+
+Description Get (Retrive a job):The information for each job can be retrieved by the id that is sent using the API
+router.get('/jobs/:id', UserController.getJobById); //retrieve.
+Job listings will be displayed on the platform
+And returns this object:{
+Id:string,
+jobTitle: String,
+
+description: String,
+
+requirements: String[],
+
+location:string,
+
+salary: Number
+
+}
