@@ -1,10 +1,10 @@
-## Description post(applay for a job):
-#  Job seekers will be able to apply for jobs by submitting their
-# resumes and cover letters through the platform.
-# applying and adding pdf resumes using multer, and its stored as binary data =buffer.
-# Through this api, an apply will be created containing a special id ,name, email ,phone, cover letter and resume
-# and the response of it will be a message that tell you if the operation succeeded or not.
-http://localhost:3001/apply.
+# Description post(applay for a job):
+  Job seekers will be able to apply for jobs by submitting their
+  resumes and cover letters through the platform.
+  applying and adding pdf resumes using multer, and its stored as binary data =buffer.
+  Through this api, an apply will be created containing a special id ,name, email ,phone, cover letter and resume
+  and the response of it will be a message that tell you if the operation succeeded or not.
+  http://localhost:3001/apply.
 ![Screenshot (708)](https://github.com/roaa-barq/jobApp/assets/93736802/7268c059-8bc5-4bfb-95f7-9823f674a3d5)
 
 
